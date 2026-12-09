@@ -1,6 +1,6 @@
 ---
 date: 2026-12-08T10:12:27.0000000+02:00
-image: cover.webp
+image: ./cover.webp
 tags:
   - cp_(linux)
   - linux
