@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import remarkBreaks from 'remark-breaks';
 
 const discordInviteUrl = 'https://discord.gg/dCMuaGJktf'
-const githubUrl = 'https://github.com/gretmn102'
+const githubUrl = 'https://github.com/agentlapki'
 const youtubeUrl = 'https://www.youtube.com/@agentlapki'
 
 const config: Config = {
@@ -13,7 +13,7 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://gretmn102.github.io',
+  url: 'https://agentlapki.github.io',
 
   customFields: {
     discordInviteUrl: discordInviteUrl,
@@ -27,8 +27,8 @@ const config: Config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'gretmn102', // Usually your GitHub org/user name.
-  projectName: 'gretmn102.github.io', // Usually your repo name.
+  organizationName: 'agentlapki', // Usually your GitHub org/user name.
+  projectName: 'agentlapki.github.io', // Usually your repo name.
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -51,7 +51,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/gretmn102/gretmn102.github.io/edit/main/',
+            'https://github.com/agentlapki/agentlapki.github.io/edit/main/',
           remarkPlugins: [remarkBreaks],
         },
         theme: {
@@ -80,7 +80,7 @@ const config: Config = {
       items: [
         {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: 'https://github.com/gretmn102/gretmn102.github.io',
+          href: 'https://github.com/agentlapki/agentlapki.github.io',
           label: 'GitHub',
           position: 'right',
         },
@@ -116,7 +116,7 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/gretmn102/gretmn102.github.io',
+              href: 'https://github.com/agentlapki/agentlapki.github.io',
             },
           ],
         },

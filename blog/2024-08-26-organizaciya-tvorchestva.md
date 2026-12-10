@@ -18,7 +18,7 @@ tags:
 
 ### Доступные Git площадки
 
-* [мой акк на GitHub](https://github.com/gretmn102)
+* [мой акк на GitHub](https://github.com/agentlapki)
 
   Это тот аккаунт, с которого я начал свою деятельность на GitHub'е. Жалею лишь, что начал поздно. Сюда скидываю всё то, что не стыдно скидывать.
 * [funnysockorg на GitHub](https://github.com/funnysockorg)
